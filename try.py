@@ -1,0 +1,1 @@
+conda create --name alphafold3 python=3.11
